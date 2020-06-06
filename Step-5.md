@@ -34,6 +34,14 @@ interface IDashboardState {
   - Datatable
 
 ```tsx
+import * as React from "react";
+import { List, SPTypes } from "gd-sprest-bs";
+import Strings from "../strings";
+import { DataTable } from "./datatable";
+import { Filter } from "./filter";
+import { Navigation } from "./navigation";
+import "./styles";
+
 /**
  * Dashboard
  */
