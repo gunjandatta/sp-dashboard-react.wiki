@@ -7,6 +7,9 @@
 We will be using the Bootstrap navbar component to display the navigation searchbox for user input, so we will need to hide the default search box created by the datatables.net plugin.
 
 ```css
+/** Datatables Bootstrap Plugin */
+@import "datatables.net-bs4";
+
 /** Hide the datatable search box */
 .dataTables_filter {
     display: none;
@@ -55,10 +58,22 @@ interface IDataTableState {
   - search - Applies the search filter against the datatable plugin
 
 ```tsx
+import * as jQuery from "jquery";
 import * as React from "react";
-import { Helper, jQuery, List, SPTypes, Types } from "gd-sprest-bs";
+import { Helper, List, SPTypes, Types } from "gd-sprest-bs";
 import { Components, Table } from "gd-sprest-bsx";
 import Strings from "../strings";
+
+// Data Table Properties
+interface IDataTableProps {
+    formUrl: string;
+}
+
+// Data Table State
+interface IDataTableState {
+    filter: string;
+    items: Array<Types.SP.ListItem>;
+}
 
 /**
  * Data Table
