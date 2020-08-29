@@ -18,8 +18,9 @@ Update the ```./package.json``` "name" property to the project name. This name w
 We will be using the following libraries:
 
 - Datatables.net
+   - jquery
    - datatables.net
-   - datatables.net-dt
+   - datatables.net-bs4
 - gd-sprest + Bootstrap JS + React components
    - gd-sprest-bsx
 - Babel React Loader
@@ -30,7 +31,7 @@ We will be using the following libraries:
 Run the following commands to install the libraries.
 
 ```
-npm i --save datatables.net datatables.net-dt gd-sprest-bsx
+npm i --save jquery datatables.net datatables.net-bs4 gd-sprest-bsx
 npm i --save-dev @babel/preset-react @types/react @types/react-dom react react-dom url-loader
 ```
 
@@ -50,7 +51,7 @@ React will require the `jsx` property to be set to `react`.
 
 #### DataTables.net
 
-The datatables.net-dt css file will require the url-loader in order to bundle the images into the output file. Add the following to the module rules array.
+The datatables.net-bs4 css file will require the url-loader in order to bundle the images into the output file. Add the following to the module rules array.
 
 ```js
 // Handle Image Files
